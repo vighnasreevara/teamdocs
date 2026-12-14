@@ -7,6 +7,7 @@ A lightweight collaborative document editor inspired by Google Docs. You can cre
 | | |
 | --- | --- |
 | **Live URL** | **https://teamdocs-lq5b.onrender.com** (Render free + Supabase Postgres). The first request after 15 idle minutes takes about a minute while the server wakes. |
+| **Walkthrough video** | https://drive.google.com/file/d/1I9BMvcoITdMPddDHzcyWyA3Wsq5F23tA/view?usp=sharing (4:30) |
 | **Demo users** | Alice (`alice@teamdocs.dev`), Bob (`bob@teamdocs.dev`), Charlie (`charlie@teamdocs.dev`). Pick one on the sign-in screen; no password. |
 | **Supported uploads** | `.txt`, `.md` / `.markdown` (UTF-8, up to 1 MB) and `.docx` (up to 5 MB; images are dropped) |
 

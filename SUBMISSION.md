@@ -4,6 +4,10 @@
 
 **Repository:** https://github.com/vighnasreevara/teamdocs
 
+**Walkthrough video (4:30):** https://drive.google.com/file/d/1I9BMvcoITdMPddDHzcyWyA3Wsq5F23tA/view?usp=sharing
+
+**Google Drive folder:** https://drive.google.com/drive/folders/1JpT685URlCHNJ1QCsB5gGoMzXhcZMBo6?usp=sharing
+
 ## Included
 
 | Path | What it is |
