@@ -16,8 +16,8 @@
 | `README.md` | Setup, demo users, features, tests, how to deploy, limitations |
 | `ARCHITECTURE.md` | Design, diagrams, data model, requirement-to-test table |
 | `AI_WORKFLOW.md` | How AI was used, its mistakes and fixes, the second-model review |
-| `Dockerfile`, `render.yaml`, `.env.example` | Deployment setup (not yet tested, see below) |
-| `VIDEO_URL.txt` | Placeholder for the walkthrough video link |
+| `Dockerfile`, `render.yaml`, `.env.example` | Deployment setup: built and tested locally on Postgres 17, and deployed live on Render + Supabase |
+| `VIDEO_URL.txt` | Link to the 4:30 walkthrough video (`teamdocs-walkthrough.mp4`, also in the Drive folder) |
 
 ## Works (checked by tests)
 
@@ -32,7 +32,6 @@ Verified on the live site: the full Playwright flow (`e2e/test_demo_flow.py`) pa
 
 ## Not done
 
-- **No walkthrough video yet.** `VIDEO_URL.txt` is a placeholder.
 - No real-time co-editing, comments, version history or link sharing.
 - Demo sign-in only: pick one of three seeded users, no passwords.
 - Images in `.docx` files are dropped. No database migrations (tables are created at startup).
