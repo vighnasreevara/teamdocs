@@ -65,8 +65,8 @@ Scores (0–10) before the changes: requirement coverage 6, editing 7, visual de
 
 The latest run, on the same machine:
 
-- Backend: `pytest`, **90 passed**. Includes the Hypothesis property test for access control.
+- Backend: `pytest`, **91 passed**. Includes the Hypothesis property test for access control.
 - Frontend: `vitest`, **39 passed**. `tsc -b && vite build` succeeds.
 - Browser: Playwright `e2e/test_demo_flow.py`, **1 passed** (about 18 s). It covers the full flow with three users: create, format, reload, Markdown and Word import, rename, rejecting a bad file, sharing, a viewer, a user without access, and a save conflict.
 
-Not checked: the Docker image was never built, because the Docker daemon was not running on this machine. The app is not deployed.
+Deployment: the Docker image was built and run locally against Postgres 17, and the browser test passed against it. It is deployed on Render with Supabase Postgres, and the browser test also passes against the live URL, https://teamdocs-lq5b.onrender.com. The first deploy failed because a placeholder was left in the database URL; the Render logs showed it, and it was fixed by resetting the password.

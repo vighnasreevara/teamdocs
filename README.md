@@ -6,7 +6,7 @@ A lightweight collaborative document editor inspired by Google Docs. You can cre
 
 | | |
 | --- | --- |
-| **Live URL** | _Not deployed yet. See [Deploy](#deploy) (Render + Supabase, both free)._ |
+| **Live URL** | **https://teamdocs-lq5b.onrender.com** (Render free + Supabase Postgres). The first request after 15 idle minutes takes about a minute while the server wakes. |
 | **Demo users** | Alice (`alice@teamdocs.dev`), Bob (`bob@teamdocs.dev`), Charlie (`charlie@teamdocs.dev`). Pick one on the sign-in screen; no password. |
 | **Supported uploads** | `.txt`, `.md` / `.markdown` (UTF-8, up to 1 MB) and `.docx` (up to 5 MB; images are dropped) |
 
@@ -90,4 +90,3 @@ Signing in means choosing a seeded user. The browser then sends that user's ID i
 - Comments, version history and link sharing are not built. Images inside `.docx` files are not imported.
 - Renaming is last-write-wins, as in Google Docs. Only content saves are version-checked.
 - No migrations tool: tables are created on startup (`create_all`). Fine for this schema; Alembic would come next.
-- The Docker image and Render deployment are written but were not built or deployed in this environment (the Docker daemon was not running).
