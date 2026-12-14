@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "ClaudeInChromeDomain(supabase.com)",
-      "ClaudeInChromeDomain(dashboard.render.com)",
-      "ClaudeInChromeDomain(candidateassessments.ajaia.ai)"
-    ]
-  }
-}

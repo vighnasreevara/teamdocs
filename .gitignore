@@ -16,3 +16,4 @@ architecture/
 !samples/**
 *.tsbuildinfo
 video/
+.claude/
