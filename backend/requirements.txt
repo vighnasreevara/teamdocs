@@ -1,0 +1,7 @@
+fastapi[standard]>=0.115
+sqlalchemy>=2.0
+pydantic[email]>=2.7
+psycopg[binary]>=3.2
+prometheus-client>=0.20
+python-multipart>=0.0.9
+mammoth>=1.8

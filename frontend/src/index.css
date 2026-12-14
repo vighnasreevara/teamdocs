@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-doc: "Arial", "Helvetica Neue", Helvetica, sans-serif;
+  --color-brand-50: #e8f0fe;
+  --color-brand-100: #d2e3fc;
+  --color-brand-500: #1a73e8;
+  --color-brand-600: #1765cc;
+  --color-brand-700: #185abc;
+  --color-ink: #1f1f1f;
+  --color-ink-soft: #444746;
+  --color-ink-muted: #5f6368;
+  --color-line: #dadce0;
+  --color-canvas: #f9fbfd;
+  --color-toolbar: #edf2fa;
+  --shadow-page: 0 1px 3px rgba(60, 64, 67, 0.15), 0 4px 8px 3px rgba(60, 64, 67, 0.08);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-white font-sans text-ink antialiased;
+}
+
+/* Visible keyboard focus everywhere (WCAG 2.4.7). */
+:focus-visible {
+  outline: 2px solid var(--color-brand-500);
+  outline-offset: 2px;
+}
+
+/* ---------- Document page (Tiptap / ProseMirror) ---------- */
+.doc-page .ProseMirror {
+  font-family: var(--font-doc);
+  font-size: 11pt;
+  line-height: 1.5;
+  color: #000;
+  min-height: 9in;
+  outline: none;
+  word-wrap: break-word;
+}
+.doc-page .ProseMirror > * + * {
+  margin-top: 0.5em;
+}
+.doc-page .ProseMirror h1 {
+  font-size: 20pt;
+  font-weight: 400;
+  line-height: 1.25;
+  margin-top: 0.9em;
+}
+.doc-page .ProseMirror h2 {
+  font-size: 16pt;
+  font-weight: 400;
+  line-height: 1.3;
+  margin-top: 0.85em;
+}
+.doc-page .ProseMirror h3 {
+  font-size: 13.5pt;
+  font-weight: 400;
+  color: #434343;
+  margin-top: 0.8em;
+}
+.doc-page .ProseMirror > :first-child {
+  margin-top: 0;
+}
+.doc-page .ProseMirror ul {
+  list-style: disc;
+  padding-left: 1.75em;
+}
+.doc-page .ProseMirror ol {
+  list-style: decimal;
+  padding-left: 1.75em;
+}
+.doc-page .ProseMirror ul ul {
+  list-style: circle;
+}
+.doc-page .ProseMirror li > p {
+  margin: 0;
+}
+.doc-page .ProseMirror li + li {
+  margin-top: 0.15em;
+}
+.doc-page .ProseMirror strong {
+  font-weight: 700;
+}
+.doc-page .ProseMirror blockquote {
+  border-left: 3px solid var(--color-line);
+  padding-left: 1em;
+  color: var(--color-ink-soft);
+}
+.doc-page .ProseMirror a {
+  color: var(--color-brand-500);
+  text-decoration: underline;
+}
+.doc-page .ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #9aa0a6;
+  pointer-events: none;
+  height: 0;
+}
+.doc-page .ProseMirror ::selection {
+  background: #c6dafc;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

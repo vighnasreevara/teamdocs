@@ -1,0 +1,4 @@
+Plain text import example
+
+Each line becomes a paragraph.
+Formatting characters like **these** stay as typed in .txt files.

@@ -1,0 +1,15 @@
+# Free Supabase projects pause after a week of low activity, and free Render
+# services sleep after 15 minutes. One health check a day (it queries the database)
+# keeps the demo usable for reviewers. Set the repository variable LIVE_URL.
+name: keep demo awake
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    if: ${{ vars.LIVE_URL != '' }}
+    steps:
+      - name: Wake the app and touch the database
+        run: curl --fail --silent --show-error --retry 5 --retry-delay 30 --max-time 120 "${{ vars.LIVE_URL }}/api/health"

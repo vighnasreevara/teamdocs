@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+*.db
+.env
+.pytest_cache/
+.hypothesis/
+docs/not-supported.pdf
+
+# Personal and planning files that are not part of the submission
+*.pdf
+*.eml
+architecture/
+!samples/**
+*.tsbuildinfo

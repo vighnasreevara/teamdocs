@@ -1,0 +1,19 @@
+# Render Blueprint: one free web service (Docker) serving the API and the React app.
+# Database: Supabase Postgres (free). Use the "Session pooler" connection string
+# (port 5432); the direct connection is IPv6-only and Render cannot reach it.
+services:
+  - type: web
+    name: teamdocs
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        sync: false   # paste the Supabase session pooler URI in the Render dashboard
+      - key: LOG_LEVEL
+        value: INFO
+      - key: CORS_ORIGINS
+        value: ""
+      - key: METRICS_TOKEN
+        generateValue: true   # /metrics needs "Authorization: Bearer <token>"
